@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-29T03:55:17.656Z",
+ "generado": "2026-12-01T15:55:19.563Z",
  "perfiles": [
   {
    "nombre": "@fermin2049",
@@ -65,12 +65,12 @@
    "raza_texto": "elfo",
    "oficio": "leñador",
    "oficio_texto": "leñador",
-   "aporte_dia": 0,
-   "aporte_total": 37020,
+   "aporte_dia": 1548,
+   "aporte_total": 38568,
    "titulos": [
     "Matador de serpientes ×3"
    ],
-   "racha": 3,
+   "racha": 1,
    "objetos": [
     {
      "id": 4,

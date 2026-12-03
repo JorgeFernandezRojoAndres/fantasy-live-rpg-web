@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-02T23:41:11.703Z",
+ "generado": "2026-12-03T03:41:11.828Z",
  "perfiles": [
   {
    "nombre": "@fermin2049",
@@ -31,12 +31,12 @@
    "raza_texto": "orco",
    "oficio": "minero",
    "oficio_texto": "minero",
-   "aporte_dia": 1860,
-   "aporte_total": 241606,
+   "aporte_dia": 1720,
+   "aporte_total": 243326,
    "titulos": [
     "Matador de serpientes ×7"
    ],
-   "racha": 1,
+   "racha": 2,
    "objetos": [
     {
      "id": 1,
@@ -119,7 +119,7 @@
    "raza_texto": "orco",
    "oficio": "minero",
    "oficio_texto": "minero",
-   "aporte_dia": 2550,
+   "aporte_dia": 0,
    "aporte_total": 2550,
    "titulos": [],
    "racha": 1,

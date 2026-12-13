@@ -1,6 +1,19 @@
 {
- "generado": "2026-12-12T03:41:18.870Z",
+ "generado": "2026-12-13T13:46:20.029Z",
  "perfiles": [
+  {
+   "nombre": "@davidsanjuan9477",
+   "raza": "orco",
+   "raza_texto": "orco",
+   "oficio": "agricultor",
+   "oficio_texto": "agricultor",
+   "aporte_dia": 1188,
+   "aporte_total": 1188,
+   "titulos": [],
+   "racha": 1,
+   "objetos": [],
+   "equipo": []
+  },
   {
    "nombre": "@fermin2049",
    "raza": "elfo",
@@ -31,12 +44,12 @@
    "raza_texto": "orco",
    "oficio": "minero",
    "oficio_texto": "minero",
-   "aporte_dia": 0,
-   "aporte_total": 243466,
+   "aporte_dia": 330,
+   "aporte_total": 243796,
    "titulos": [
     "Matador de serpientes ×7"
    ],
-   "racha": 2,
+   "racha": 1,
    "objetos": [
     {
      "id": 1,

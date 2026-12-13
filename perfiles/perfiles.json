@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-13T13:46:20.029Z",
+ "generado": "2026-12-13T14:46:20.072Z",
  "perfiles": [
   {
    "nombre": "@davidsanjuan9477",
@@ -7,8 +7,8 @@
    "raza_texto": "orco",
    "oficio": "agricultor",
    "oficio_texto": "agricultor",
-   "aporte_dia": 1188,
-   "aporte_total": 1188,
+   "aporte_dia": 3108,
+   "aporte_total": 3108,
    "titulos": [],
    "racha": 1,
    "objetos": [],
@@ -44,8 +44,8 @@
    "raza_texto": "orco",
    "oficio": "minero",
    "oficio_texto": "minero",
-   "aporte_dia": 330,
-   "aporte_total": 243796,
+   "aporte_dia": 1860,
+   "aporte_total": 245326,
    "titulos": [
     "Matador de serpientes ×7"
    ],
